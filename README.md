@@ -35,6 +35,11 @@ This repository is tested on Ubuntu 20.04 using a V100 and the following setting
 - Cuda 11.0+
 - PyTorch 1.10+
 
+## Codec Comparison
+For a detailed comparison of AudioDec with other neural audio codecs (SoundStream, Lyra) and classic audio codecs (Opus, AAC, MP3, etc.), please refer to:
+- [Codec Comparison Guide (English)](docs/CODEC_COMPARISON.md)
+- [音频编解码器对比指南 (中文)](docs/CODEC_COMPARISON_ZH.md)
+
 ## Folder architecture
 - **bin**:
 The folder of training, stats extraction, testing, and streaming templates.
@@ -42,6 +47,8 @@ The folder of training, stats extraction, testing, and streaming templates.
 The folder of config files (.yaml).
 - **dataloader**:
 The source codes of data loading.
+- **docs**:
+Documentation including codec comparison guides.
 - **exp**:
 The folder for saving models.
 - **layers**:
