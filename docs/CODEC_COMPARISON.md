@@ -23,7 +23,7 @@ This document provides a comprehensive comparison between AudioDec and other neu
 
 ### AudioDec
 
-AudioDec is an open-source streaming high-fidelity neural audio codec developed by Meta Research. 
+AudioDec is an open-source streaming high-fidelity neural audio codec developed by Meta Research.
 
 **Key Features:**
 - **Sample Rate**: 48 kHz (also supports 24 kHz)
